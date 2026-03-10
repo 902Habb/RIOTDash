@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  /* Canadian Cancer Society Red + RIOT branding */
+  --color-ccs-red: #E4002B;
+  --color-ccs-red-dark: #B8001F;
+  --color-ccs-red-light: #FF1A45;
+  --color-riot-black: #1A1A2E;
+  --color-riot-dark: #16213E;
+  --color-riot-navy: #0F3460;
+  --color-riot-accent: #E94560;
+  --color-riot-white: #F8F8F8;
+  --color-riot-gray: #A0A0B0;
+  --color-riot-card: #1E2A4A;
+  --color-riot-card-light: #253555;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(228, 0, 43, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(228, 0, 43, 0.6);
+  }
+}
+
+@keyframes count-up {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+.animate-fade-in-up-delay-1 {
+  animation: fade-in-up 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-up-delay-2 {
+  animation: fade-in-up 0.8s ease-out 0.4s forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-up-delay-3 {
+  animation: fade-in-up 0.8s ease-out 0.6s forwards;
+  opacity: 0;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #E4002B, #FF6B6B, #E4002B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-card {
+  background: rgba(30, 42, 74, 0.6);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}

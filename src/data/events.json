@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1",
+    "title": "Cancer Research 101: Getting Started in the Lab",
+    "description": "An introductory workshop for undergrads interested in cancer research. Learn about current research methodologies, meet faculty mentors, and discover how to get involved in ongoing projects across Atlantic Canada.",
+    "date": "2026-03-28",
+    "time": "14:00",
+    "location": "Dalhousie University, Life Sciences Centre, Halifax, NS",
+    "type": "workshop",
+    "spots": 50,
+    "registered": 32,
+    "image": "",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "title": "Atlantic Canada Undergraduate Cancer Research Symposium",
+    "description": "A full-day symposium featuring undergraduate research presentations, keynote speakers from leading cancer research institutions, and networking opportunities with researchers across the Atlantic provinces.",
+    "date": "2026-04-15",
+    "time": "09:00",
+    "location": "University of New Brunswick, Fredericton, NB",
+    "type": "conference",
+    "spots": 200,
+    "registered": 145,
+    "image": "",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "title": "Fundraising Gala: Run for Research",
+    "description": "Join fellow students for a 5K run/walk to raise funds for undergraduate cancer research scholarships. All proceeds go directly to funding student-led research projects in Atlantic Canada.",
+    "date": "2026-04-05",
+    "time": "08:00",
+    "location": "Point Pleasant Park, Halifax, NS",
+    "type": "fundraiser",
+    "spots": 300,
+    "registered": 187,
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "4",
+    "title": "Bioinformatics in Cancer Research Workshop",
+    "description": "Hands-on workshop covering computational approaches to cancer research. Learn to analyze genomic data, use bioinformatics tools, and understand how data science drives modern oncology research.",
+    "date": "2026-04-22",
+    "time": "10:00",
+    "location": "Memorial University, St. John's, NL",
+    "type": "workshop",
+    "spots": 30,
+    "registered": 28,
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "5",
+    "title": "Meet the Researchers: Cancer Biology Panel",
+    "description": "An intimate panel discussion with leading cancer researchers from universities across Atlantic Canada. Ask questions, learn about career paths, and discover mentorship opportunities.",
+    "date": "2026-05-02",
+    "time": "18:00",
+    "location": "University of Prince Edward Island, Charlottetown, PE",
+    "type": "networking",
+    "spots": 60,
+    "registered": 41,
+    "image": "",
+    "featured": true
+  },
+  {
+    "id": "6",
+    "title": "Grant Writing for Undergrads",
+    "description": "Learn the fundamentals of writing successful research grant applications. This workshop is tailored for undergraduate students looking to fund their cancer research projects.",
+    "date": "2026-05-10",
+    "time": "13:00",
+    "location": "Acadia University, Wolfville, NS",
+    "type": "workshop",
+    "spots": 40,
+    "registered": 15,
+    "image": "",
+    "featured": false
+  }
+]
